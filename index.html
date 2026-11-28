@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f7fb"><title>Planificación de exámenes · Coloración de grafos</title>
+  <link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./styles-polish.css">
+</head>
+<body>
+  <header class="topbar"><div><div class="eyebrow">MATEMÁTICAS · INVESTIGACIÓN OPERATIVA</div><h1>Planificador de exámenes</h1><p>Coloración de grafos basada en Malkawi et al. (2008)</p></div><button id="run-top" class="primary">▶ Ejecutar algoritmo</button></header>
+  <main>
+    <aside class="sidebar">
+      <h2>Parámetros</h2>
+      <label>Franjas por día <input id="slots" type="number" min="1" max="12" value="3"></label>
+      <label>Capacidad concurrente <input id="capacity" type="number" min="1" value="4"></label>
+      <label>Máximo de exámenes diarios por alumno <input id="maxDaily" type="number" min="1" value="2"></label>
+      <label>γ · peso entre días <input id="gamma" type="number" min="0" step="0.5" value="3"></label>
+      <label>Regla de separación <select id="separation"><option value="articulo">Artículo (pseudocódigo)</option><option value="ampliada">Variante ampliada</option></select></label>
+      <label>Días libres máximos <input id="maxGap" type="number" min="0" value="2"></label>
+      <label>Días máximos disponibles <input id="maxDays" type="number" min="1" value="15"></label>
+      <div class="note">Las secciones de una asignatura ocupan sesiones concurrentes, pero siguen siendo un solo vértice.</div>
+    </aside>
+    <section class="content">
+      <nav class="tabs" aria-label="Secciones">
+        <button class="tab active" data-tab="inicio">Inicio</button><button class="tab" data-tab="datos">Datos</button><button class="tab" data-tab="grafo">Grafo</button><button class="tab" data-tab="ejecucion">Ejecución</button><button class="tab" data-tab="horario">Horario</button><button class="tab" data-tab="analisis">Análisis</button><button class="tab" data-tab="experimentos">Experimentos</button><button class="tab" data-tab="articulo">Artículo</button>
+      </nav>
+      <div id="view" class="view"></div>
+    </section>
+  </main>
+  <script src="./app.js" defer></script>
+</body>
+</html>

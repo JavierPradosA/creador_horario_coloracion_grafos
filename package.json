@@ -1,0 +1,9 @@
+{
+  "name": "planificador-examenes-grafos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicación local de planificación de exámenes con coloración de grafos",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
