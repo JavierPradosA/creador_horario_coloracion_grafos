@@ -33,3 +33,13 @@ El parámetro γ queda visible, pero no altera la selección voraz porque el pse
 - `server.js`: servidor local Node.js sin dependencias.
 - `index.html`, `styles.css`, `app.js`: aplicación y lógica interactiva del navegador.
 - Los módulos `.py` conservan una implementación de referencia y pruebas opcionales. Para ejecutarlas: `pip install -r requirements-dev.txt` y `python -m pytest -q`.
+
+## Declaración de uso de Inteligencia Artificial
+
+El código fuente de esta aplicación web interactiva ha sido generado con el apoyo de herramientas de **Inteligencia Artificial**, tomando como base teórica y funcional el estudio de **Malkawi, Al-Haj Hassan y Al-Haj Hassan (2008)** (*"A New Exam Scheduling Algorithm Using Graph Coloring"*).
+
+Todo el desarrollo se ha llevado a cabo bajo **supervisión, validación y criterio humano** por parte del equipo de autores:
+
+* **Fidelidad algorítmica:** Revisión exhaustiva del código generado frente al pseudocódigo y las restricciones descritas en el artículo original (control de aulas simultáneas, descanso intradía $D_1 > 1$ y tope diario de exámenes).
+* **Auditoría y corrección:** Identificación y ajuste manual de las discrepancias detectadas entre la teoría planteada en el *paper* y su implementación real, incorporando además el modo variante para los parámetros omitidos en el estudio (como el límite de días libres $x$).
+* **Validación experimental:** Pruebas unitarias y verificación manual de los resultados mediante los conjuntos de prueba ($K_4$, $C_5$, $H_8$) y los *benchmarks* de referencia.
